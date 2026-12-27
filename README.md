@@ -122,7 +122,7 @@ git push -u origin main
 2. Connect your GitHub account and select your repository.
 3. Keep the **Root Directory** as `./` (the repository root — `vercel.json` handles building `frontend/` and routing `/api/*` to `api/index.py`).
 4. Leave Framework Preset as **Other** (configured via `vercel.json`):
-   - Install Command: `npm --prefix frontend install`
+   - Install Command: `npm --prefix frontend run dev -- --host 127.0.0.1 --port 5173`
    - Build Command: `npm --prefix frontend run build`
    - Output Directory: `frontend/dist`
 5. Click **Deploy**.
